@@ -1,9 +1,9 @@
 {
- "versao": "1.40.1",
+ "versao": "1.41",
  "data": "07/12",
- "zip": "LAILA-1.40.1.zip",
- "sha256": "965feb8ca3caadcdbbb83d574f005b4b012ff37d1c73ca929dc9483ac5fdca86",
- "tamanho": 15993518,
- "resumo": "Três modelos da Escriba, e ela atravessa a página",
+ "zip": "LAILA-1.41.zip",
+ "sha256": "27af8c65de70a40f507e0c78adc1cbed3914a87c80a351029dfa9cb3088d204a",
+ "tamanho": 16012431,
+ "resumo": "Cada tarefa com o modelo certo, e você vê o que a Escriba está fazendo",
  "notas": "notas.html"
 }
