@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.41.1 · 7 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.41.2 · 7 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,14 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.41.1</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.41.2</footer>
 <script>const V=[
+{v:'1.41.2',d:'07/12',t:'Trials com a Escriba de verdade, e a Escriba lê a campanha',tag:'Geral',g:[
+ ['A Escriba entende a tarefa de cada caso',['Ela agora recebe as regras do caso, o texto original (nos casos de reescrever), o limite e a contagem de palavras feita pela Laila. Num caso de corte, ela sabe que você só pode tirar e condensar: não pede para acrescentar, explicar ou dar sentido a algo, e não manda cortar o que cabe no limite.','O ponto do limite de palavras é conferido pela própria Laila, com a mesma contagem que aparece embaixo do texto (a Escriba contava errado). A leitura mostra quantas palavras o seu texto tem.','Corrigido: um texto normal levou nota zero porque a Escriba disse que ele “não fazia sentido”. Agora esse veredito só vale se o texto também parecer embaralhado para a Laila.']],
+ ['Ler de novo, e de fundo',['“Pedir outra leitura à Escriba” aparece sempre que já há uma leitura: um caso feito não trava mais.','Na revisão, “deixar a Escriba ler e ir para o próximo caso”: ela lê de fundo e, quando termina, um aviso no canto traz o caso, a nota e o botão “ver o resultado”. Com a janela escondida, chega uma notificação do sistema com a nota.']],
+ ['O seu texto não some',['O texto e o porquê de cada caso ficam guardados enquanto você escreve. Sair do caso por qualquer caminho não perde mais o rascunho.','No topo dos casos, “Em andamento” lista os casos começados e ainda não fechados, sem depender do filtro. Com um filtro ligado, a tela diz quantos casos ele esconde e oferece “mostrar todos”.']],
+ ['A Escriba lê a campanha',['No painel da campanha, “pedir a leitura”: a Escriba lê tudo o que a campanha tem (premissa, mundo, tom, contrato, fichas, arcos, revelações, fios e crônicas) e devolve um relatório para o mestre: um resumo, o que resolver antes da próxima sessão, as incongruências (fatos que não batem), o que falta para a mesa e as perguntas que ela faria a você. Cada ponto mostra de onde veio, e as fichas abrem com um clique.','É só leitura: nada na campanha muda. A última leitura fica guardada para abrir depois.']]
+],lim:['A leitura da campanha é feita em partes de umas 1.600 palavras; cada parte leva o índice de todas as fichas, mas contradições entre partes distantes podem escapar. Ela também erra: confira nas fichas antes de mexer.']},
 {v:'1.41.1',d:'07/12',t:'Livro novo não é indexado sozinho, a Escriba diz o que ele é, e a intrusão virou um relance',tag:'Geral',g:[
  ['Livros na estante',['Guardar um livro na estante não começa mais o índice. Indexar continua sendo um pedido: “indexar com a Escriba”, embaixo da capa.','Com a Laila Iluminada, a Escriba lê a capa, o sumário e as primeiras páginas do livro novo e diz o que ele é: o sistema (igual ao que já está na estante, quando for o mesmo), o título limpo, a sigla que a comunidade usa e o tipo (básico, do mestre, bestiário, suplemento, cenário, aventura). Vem como proposta: você aceita o que quiser.','Na Estante, “a Escriba confere o que é cada livro” faz o mesmo para os livros que já estavam lá.','Corrigido: soltar um PDF na Estante guardava o livro duas vezes. E o mesmo arquivo (mesmo nome e tamanho) não entra de novo.']],
  ['Parar tudo',['Na fila da Escriba e no monitor do canto, “parar tudo e limpar a fila” pausa o índice em andamento e esvazia a fila de uma vez. O que já foi lido fica guardado.']],

@@ -1,9 +1,9 @@
 {
- "versao": "1.41.1",
+ "versao": "1.41.2",
  "data": "07/12",
- "zip": "LAILA-1.41.1.zip",
- "sha256": "31caa22abbc047750b79b54b728ebcaaa885aa2760254db835d2d40a32831dd1",
- "tamanho": 16016397,
- "resumo": "Livro novo não é indexado sozinho, a Escriba diz o que ele é, e a intrusão virou um relance",
+ "zip": "LAILA-1.41.2.zip",
+ "sha256": "32851c54197b464e7aaf1b66d386d7e43f9f42a96b9a4dfefe415d9a7677dd81",
+ "tamanho": 16024607,
+ "resumo": "Trials com a Escriba de verdade, e a Escriba lê a campanha",
  "notas": "notas.html"
 }
