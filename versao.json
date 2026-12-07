@@ -1,9 +1,9 @@
 {
- "versao": "1.40",
+ "versao": "1.40.1",
  "data": "07/12",
- "zip": "LAILA-1.40.zip",
- "sha256": "8658f4c7409c57ebdf4d6840db2484c15933957f92fb0574d96097d60abfd53a",
- "tamanho": 15993474,
- "resumo": "A Escriba propõe, ensina e consulta os seus livros",
+ "zip": "LAILA-1.40.1.zip",
+ "sha256": "965feb8ca3caadcdbbb83d574f005b4b012ff37d1c73ca929dc9483ac5fdca86",
+ "tamanho": 15993518,
+ "resumo": "Três modelos da Escriba, e ela atravessa a página",
  "notas": "notas.html"
 }
