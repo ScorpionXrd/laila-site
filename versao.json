@@ -1,9 +1,9 @@
 {
- "versao": "1.38",
+ "versao": "1.39",
  "data": "06/12",
- "zip": "LAILA-1.38.zip",
- "sha256": "2486b310c9557338b5e2a9c1fa903db9e63943cf868abe25e5ebba980bc999d5",
- "tamanho": 15861638,
- "resumo": "A Laila se atualiza sozinha pelo site",
+ "zip": "LAILA-1.39.zip",
+ "sha256": "ef39969ca49593f019fd1f160f49c8faf62b10110c1b681f2e017ffde322d3ab",
+ "tamanho": 15925547,
+ "resumo": "Laila Iluminada: a Escriba lê de verdade, e a Laila para de fingir",
  "notas": "notas.html"
 }
