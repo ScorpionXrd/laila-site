@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.41.3 · 8 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.41.4 · 8 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,15 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.41.3</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.41.4</footer>
 <script>const V=[
+{v:'1.41.4',d:'08/12',t:'Ver a Escriba em detalhes, a leitura da campanha vira trabalho e a tela inicial arrumada',tag:'Geral',g:[
+ ['A Escriba em detalhes',['Na tela dela, “ver em detalhes” abre o que está acontecendo: a fase de agora (carregando o modelo, lendo o pedido, escrevendo a resposta), quanto ela já escreveu e a que velocidade, o tempo decorrido e o que falta pelo ritmo real, qual modelo está trabalhando, e a lista de todos os passos da tarefa, com o que está pronto, o que está em andamento e quanto cada um levou. A escolha fica guardada.','A barra mostra a tarefa inteira, não mais cada passo enchendo e esvaziando.','A fase deixou de dizer “a Escriba escreve à margem” para tudo: agora diz o que ela faz de verdade.']],
+ ['A leitura da campanha vira trabalho',['Cada pergunta da Escriba pode ser respondida ali mesmo; a resposta entra no que a Laila sabe do mundo, como em Alimentar a Laila.','O que falta e as incongruências viram pendências do mestre com um clique (aparecem no Painel e no fechamento da sessão), ou são marcadas como resolvidas ou “não é problema”. As prioridades também viram pendências.','O cartão no Painel mostra quantos pontos ainda estão em aberto e abre a última leitura mesmo antes de a Escriba acordar.']],
+ ['Criaturas',['“Para um grupo de nível 7” agora busca criaturas de nível 6 a 9 (no Pathfinder 2e, um encontro usa criaturas do nível do grupo −1 a +2), as mais próximas primeiro. Plurais como “animais” e “dragões” viram o traço certo.','Os bestiários de Fabula Ultima (“Lv 10”) também entram na tabela de criaturas.']],
+ ['Tela inicial e menu',['Na tela inicial, Trials, Masterclass e a Biblioteca ficam em “Aprender”; a Estante, em “Livros”; o resto, em “Ferramentas”.','No menu de dentro da campanha, Trials, Masterclass e Estante saíram de “Ferramentas” (ficam na tela inicial).']],
+ ['Correções',['Soltar PDFs na Estante deixava o aviso “Solte os PDFs na Estante” preso na tela, e só F5 resolvia.','As falhas visuais pequenas eram raras demais (uma a cada quatro minutos, mais ou menos); agora aparecem a cada minuto ou menos com a Escriba à vista, mais quando ela está carregada.']]
+],lim:['Três livros da sua estante não têm texto (são imagens escaneadas): City of Mist BR, Howl of the Wild e No Room for a Wallflower. Sem texto, a Escriba não consegue indexar nem responder sobre eles.']},
 {v:'1.41.3',d:'08/12',t:'Perguntas de criaturas: a lista vem completa dos bestiários',tag:'Geral',g:[
  ['Criaturas por nível, ambiente e traço',['Perguntas como “5 monstros bons para nível 7, aquáticos” falhavam: a busca entrega umas oito páginas e um bestiário tem centenas, com as criaturas certas espalhadas. Agora a Laila lê direto os blocos de estatística dos bestiários (nome, nível, traços, natação, voo, escavação), sem IA, filtra pelo que a pergunta pede e entrega à Escriba a lista completa e as páginas dessas criaturas. A Escriba só escolhe e explica por que cada uma é boa.','Embaixo da resposta aparece a tabela das criaturas que passaram no filtro, com o link de cada página. Se houver poucas no nível pedido, a Laila amplia um ou dois níveis para cima e para baixo, e avisa.','Entende: nível (ou faixa de níveis), aquáticas ou anfíbias (mar, rio, lago, água), que voam, que cavam, e qualquer traço do livro (dragão, morto-vivo, fada, demônio…).']]
 ],lim:['Funciona com os blocos de estatística no formato do Pathfinder 2e (“CRIATURA 7”, em português ou inglês). Bestiários de outros sistemas, com outro formato, ainda passam só pela busca comum.']},

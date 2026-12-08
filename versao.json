@@ -1,9 +1,9 @@
 {
- "versao": "1.41.3",
+ "versao": "1.41.4",
  "data": "08/12",
- "zip": "LAILA-1.41.3.zip",
- "sha256": "694db7ddd2246ab488561ec1873bb2286d4a26440debbc43ca83ab2a2366e9b1",
- "tamanho": 16028704,
- "resumo": "Perguntas de criaturas: a lista vem completa dos bestiários",
+ "zip": "LAILA-1.41.4.zip",
+ "sha256": "9fde0f4899033df7791c0714a22749315fbcdbbb85b998ea949491b47bd3ed20",
+ "tamanho": 16034348,
+ "resumo": "Ver a Escriba em detalhes, a leitura da campanha vira trabalho e a tela inicial arrumada",
  "notas": "notas.html"
 }
