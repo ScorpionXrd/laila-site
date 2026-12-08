@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.41.2 · 7 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.41.3 · 8 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,11 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.41.2</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.41.3</footer>
 <script>const V=[
+{v:'1.41.3',d:'08/12',t:'Perguntas de criaturas: a lista vem completa dos bestiários',tag:'Geral',g:[
+ ['Criaturas por nível, ambiente e traço',['Perguntas como “5 monstros bons para nível 7, aquáticos” falhavam: a busca entrega umas oito páginas e um bestiário tem centenas, com as criaturas certas espalhadas. Agora a Laila lê direto os blocos de estatística dos bestiários (nome, nível, traços, natação, voo, escavação), sem IA, filtra pelo que a pergunta pede e entrega à Escriba a lista completa e as páginas dessas criaturas. A Escriba só escolhe e explica por que cada uma é boa.','Embaixo da resposta aparece a tabela das criaturas que passaram no filtro, com o link de cada página. Se houver poucas no nível pedido, a Laila amplia um ou dois níveis para cima e para baixo, e avisa.','Entende: nível (ou faixa de níveis), aquáticas ou anfíbias (mar, rio, lago, água), que voam, que cavam, e qualquer traço do livro (dragão, morto-vivo, fada, demônio…).']]
+],lim:['Funciona com os blocos de estatística no formato do Pathfinder 2e (“CRIATURA 7”, em português ou inglês). Bestiários de outros sistemas, com outro formato, ainda passam só pela busca comum.']},
 {v:'1.41.2',d:'07/12',t:'Trials com a Escriba de verdade, e a Escriba lê a campanha',tag:'Geral',g:[
  ['A Escriba entende a tarefa de cada caso',['Ela agora recebe as regras do caso, o texto original (nos casos de reescrever), o limite e a contagem de palavras feita pela Laila. Num caso de corte, ela sabe que você só pode tirar e condensar: não pede para acrescentar, explicar ou dar sentido a algo, e não manda cortar o que cabe no limite.','O ponto do limite de palavras é conferido pela própria Laila, com a mesma contagem que aparece embaixo do texto (a Escriba contava errado). A leitura mostra quantas palavras o seu texto tem.','Corrigido: um texto normal levou nota zero porque a Escriba disse que ele “não fazia sentido”. Agora esse veredito só vale se o texto também parecer embaralhado para a Laila.']],
  ['Ler de novo, e de fundo',['“Pedir outra leitura à Escriba” aparece sempre que já há uma leitura: um caso feito não trava mais.','Na revisão, “deixar a Escriba ler e ir para o próximo caso”: ela lê de fundo e, quando termina, um aviso no canto traz o caso, a nota e o botão “ver o resultado”. Com a janela escondida, chega uma notificação do sistema com a nota.']],

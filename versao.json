@@ -1,9 +1,9 @@
 {
- "versao": "1.41.2",
- "data": "07/12",
- "zip": "LAILA-1.41.2.zip",
- "sha256": "32851c54197b464e7aaf1b66d386d7e43f9f42a96b9a4dfefe415d9a7677dd81",
- "tamanho": 16024607,
- "resumo": "Trials com a Escriba de verdade, e a Escriba lê a campanha",
+ "versao": "1.41.3",
+ "data": "08/12",
+ "zip": "LAILA-1.41.3.zip",
+ "sha256": "694db7ddd2246ab488561ec1873bb2286d4a26440debbc43ca83ab2a2366e9b1",
+ "tamanho": 16028704,
+ "resumo": "Perguntas de criaturas: a lista vem completa dos bestiários",
  "notas": "notas.html"
 }
