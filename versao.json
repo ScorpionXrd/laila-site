@@ -1,9 +1,9 @@
 {
- "versao": "1.41.5",
- "data": "08/12",
- "zip": "LAILA-1.41.5.zip",
- "sha256": "8c3254bab80260198bee4e1a0731e9b4e9c1d9feec024ebfd3b24a7702ac6915",
- "tamanho": 16034694,
- "resumo": "Criaturas em livros em inglês",
+ "versao": "1.41.6",
+ "data": "12/12",
+ "zip": "LAILA-1.41.6.zip",
+ "sha256": "5760782e5309c4fb8fc04e5710aa858f208dc1911210d788adcf251109293e0b",
+ "tamanho": 16036268,
+ "resumo": "Masterclass revisado e um glitch que se lê",
  "notas": "notas.html"
 }
