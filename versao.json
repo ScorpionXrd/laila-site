@@ -1,9 +1,9 @@
 {
- "versao": "1.41.6",
+ "versao": "1.42",
  "data": "12/12",
- "zip": "LAILA-1.41.6.zip",
- "sha256": "5760782e5309c4fb8fc04e5710aa858f208dc1911210d788adcf251109293e0b",
- "tamanho": 16036268,
- "resumo": "Masterclass revisado e um glitch que se lê",
+ "zip": "LAILA-1.42.zip",
+ "sha256": "651e0ca85d5004d785c7fea05965247dbb259d2a788d6c4f71a10785c5abf31e",
+ "tamanho": 16104921,
+ "resumo": "A Laila no celular, fora de casa",
  "notas": "notas.html"
 }

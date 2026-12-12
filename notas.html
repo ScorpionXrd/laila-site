@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.41.6 · 12 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.42 · 12/12</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,13 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.41.6</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.42</footer>
 <script>const V=[
+{v:'1.42',d:'12/12',t:'A Laila no celular, fora de casa',tag:'Geral',g:[
+ ['Celular',['Nova ferramenta no início: “Laila no celular”. Você define uma senha, liga o acesso de fora e aponta a câmera do celular para o QR. O celular passa a usar a Laila deste computador, de qualquer lugar: as campanhas, os livros e a Escriba continuam no PC, e o celular só mostra e edita.','Dois jeitos de abrir o endereço: pelo Tailscale (grátis, endereço fixo, dá para salvar o atalho no celular; precisa instalar o Tailscale no PC uma vez) ou por um túnel rápido da Cloudflare, sem instalar nada, mas com endereço novo cada vez que liga.','No celular, “Adicionar à tela inicial” instala a Laila como app, com ícone próprio.','O computador precisa ficar ligado e com a Laila aberta. Enquanto o acesso de fora estiver ligado, fechar a aba no PC não desliga a Laila; só o botão Encerrar desliga.']],
+ ['Segurança',['Sem senha, ninguém de fora entra. Depois de 8 senhas erradas seguidas, a entrada trava por 10 minutos. Trocar a senha tira todos os aparelhos que já entraram, e há um botão para tirar todos.','Quem está de fora não consegue mudar a senha, ligar ou desligar o acesso, nem encerrar a Laila.']],
+ ['Tela pequena',['A Laila agora cabe na tela do celular: o topo quebra em duas linhas que deslizam para o lado, as janelas usam a largura toda, tabelas rolam dentro delas e os campos não dão mais zoom sozinhos no iPhone.']]
+]},
 {v:'1.41.6',d:'12/12',t:'Masterclass revisado e um glitch que se lê',tag:'Geral',g:[
  ['Masterclass',['Saíram as caixas de texto que ninguém lia: a de “o que um tem que o outro não tem”, na comparação, e a de escrever a sua versão com a conferência por palavras. Escrever a sua versão agora só aparece com a Laila Iluminada, fechado e opcional (“Praticar escrevendo”), e quem lê é a Escriba.','A leitura da Escriba na prática confere só os passos daquela aula. Antes ela também marcava conceitos de outras aulas, e vinham oito a dez apontamentos sem ligação com o que a aula ensina.','Na aula “O contrato de criação da mesa”, um dos textos trazia o contrato da campanha junto com a lore, e o outro só a lore. Agora o contrato aparece acima, valendo para os dois, e as duas versões comparam a mesma coisa.','A pergunta da comparação é a certa para cada trilha: na do jogador, com qual a mesa tem mais com o que jogar; na do mestre, com qual o mestre tem mais o que usar; em Segurança, qual cuida melhor de quem está na mesa.']],
  ['Glitch',['As letras corrompidas agora são parecidas com as de verdade (a vira 4, e vira 3, o vira 0, às vezes um risco por cima), e dá para ler boa parte da frase, em vez de um monte de sinais.','A intrusão dela agora mexe na página toda, por menos de um segundo: estática, a página troca de cor por um ou dois quadros (usando as cores do visual em uso), painéis da tela são cortados em fatias e saltam para o lado, faixas invertem o que está embaixo, e a frase pisca três vezes, corrompida mas quase legível.']]
