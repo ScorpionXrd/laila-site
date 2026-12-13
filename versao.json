@@ -1,9 +1,9 @@
 {
- "versao": "1.45",
+ "versao": "1.46",
  "data": "13/12",
- "zip": "LAILA-1.45.zip",
- "sha256": "77a7addbf076f01a086649627d99040f8ca935b03f62a722da0b24f17c19996b",
- "tamanho": 16374932,
- "resumo": "Ficha completa para cada arquétipo",
+ "zip": "LAILA-1.46.zip",
+ "sha256": "c21c6a461721b4630da9ae0399b2af4d7ee668cb492d11dfd59628ed5e6cac0e",
+ "tamanho": 16385137,
+ "resumo": "A leitura da lore conversa entre si",
  "notas": "notas.html"
 }
