@@ -1,9 +1,9 @@
 {
- "versao": "1.42",
- "data": "12/12",
- "zip": "LAILA-1.42.zip",
- "sha256": "651e0ca85d5004d785c7fea05965247dbb259d2a788d6c4f71a10785c5abf31e",
- "tamanho": 16104921,
- "resumo": "A Laila no celular, fora de casa",
+ "versao": "1.43",
+ "data": "13/12",
+ "zip": "LAILA-1.43.zip",
+ "sha256": "e0acdca1ced6925fc090db704a42b747aaf790039e4842d3cf8ec26892cd6c4e",
+ "tamanho": 16122483,
+ "resumo": "Fate: da história do personagem para a ficha",
  "notas": "notas.html"
 }
