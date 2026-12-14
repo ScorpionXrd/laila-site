@@ -1,9 +1,9 @@
 {
- "versao": "1.47.2",
+ "versao": "1.47.3",
  "data": "14/12",
- "zip": "LAILA-1.47.2.zip",
- "sha256": "de68193a06d69ccf108ebbcb5511045f13b2f0749930347f85bdf98504cd4835",
- "tamanho": 16448599,
- "resumo": "Ditado, e a Escriba confere o que a entrega precisa ter",
+ "zip": "LAILA-1.47.3.zip",
+ "sha256": "3cd2cb0869b07d7bbc4c44b8d0561242bcda1d07ae55a09c6d1da33586c1b79d",
+ "tamanho": 16448439,
+ "resumo": "Ditado escreve enquanto você fala",
  "notas": "notas.html"
 }

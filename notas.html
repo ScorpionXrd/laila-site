@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.47.2 · 14 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.47.3 · 14 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,13 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.47.2</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.47.3</footer>
 <script>const V=[
+{v:'1.47.3',d:'14/12',t:'Ditado escreve enquanto você fala',tag:'Geral',g:[
+ ['Escrever enquanto fala',['O áudio é cortado nas pausas (depois de uns 3 segundos de fala) e cada trecho vai para a transcrição enquanto você continua falando. O texto aparece frase a frase, com alguns segundos de atraso, sempre na ordem e a partir do cursor.','Quem preferir pode desligar na janela do ditado: aí tudo é transcrito no fim, um pouco mais preciso, porque o whisper vê o contexto inteiro.','Cada trecho leva junto o fim do que já foi escrito, para a transcrição manter o fio.']],
+ ['Nomes e palavras do seu mundo',['A janela do ditado ganhou uma lista de palavras que ele deve conhecer, além dos nomes da mesa, que já entram sozinhos.','Um nome que o ditado ouve quase igual a um conhecido é trocado pelo certo: “Baldris” vira “Valdris”. Isso vale só para palavras com maiúscula, então “mora” continua “mora”.','Para casos teimosos, escreva uma correção fixa, como “Baldris => Valdris”.']],
+ ['Modelo máximo',['Novo modelo “máximo” (Whisper large-v3, 1,1 GB): o mais preciso em português, mas bem mais lento no processador. O “preciso” continua o equilíbrio recomendado.','Basta um modelo instalado: os outros podem ser apagados.']],
+ ['Correção',['O microfone descolava da caixa de texto e ficava flutuando na tela ao rolar a página. Agora ele fica preso no canto da caixa.']]]},
 {v:'1.47.2',d:'14/12',t:'Ditado, e a Escriba confere o que a entrega precisa ter',tag:'Geral',g:[
  ['Ditado',['Em qualquer caixa de texto grande aparece um microfone no canto (ou use a tecla F9). Clique para falar e clique de novo para parar: o texto entra onde estava o cursor.','A transcrição é feita no computador, pelo whisper.cpp: o áudio não vai para a internet. Pelo celular também funciona, se a Laila estiver aberta no computador.','É um extra opcional: na primeira vez, o microfone abre a instalação. São dois modelos: rápido (190 MB) e preciso (574 MB, melhor com português misturado com inglês e com nomes). O programa tem mais 9 MB.','Os nomes da mesa aberta (ou do personagem) vão junto, para o ditado acertar a grafia deles. O microfone pode ser escondido na própria janela do ditado.']],
  ['A entrega no centro do feedback',['A Escriba reagia a frases soltas e não apontava o que faltava no que o jogador tinha de entregar.','Agora, logo depois da leitura geral, ela tira do pedido o que a entrega precisa ter (por exemplo núcleos, pilares, drive, o tamanho, onde termina) e confere item por item: cumpre, fraco, falta ou contradiz. Também diz como o texto divide o espaço (por exemplo, “quase tudo é a noite da crise”).','O feedback combinado começa pelo que falta na entrega. Contradições vêm depois, escrita por último. A conferência aparece no topo da Leitura.','O ponto onde o texto deve terminar passou a ser tratado como limite, não como foco: ela não pede mais para “focar na noite da crise”.','Ela conhece os termos do método da Laila (núcleos, pilar, drive). Se o mestre definiu diferente, vale o dele.']],
