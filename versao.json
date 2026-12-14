@@ -1,9 +1,9 @@
 {
- "versao": "1.47.1",
+ "versao": "1.47.2",
  "data": "14/12",
- "zip": "LAILA-1.47.1.zip",
- "sha256": "74d74c14923a01ed62064efc47135feb582a720786decba8aefd3214d3c73412",
- "tamanho": 16418693,
- "resumo": "A Escriba pergunta antes de ler e não repete pontos",
+ "zip": "LAILA-1.47.2.zip",
+ "sha256": "de68193a06d69ccf108ebbcb5511045f13b2f0749930347f85bdf98504cd4835",
+ "tamanho": 16448599,
+ "resumo": "Ditado, e a Escriba confere o que a entrega precisa ter",
  "notas": "notas.html"
 }
