@@ -1,9 +1,9 @@
 {
- "versao": "1.46.4",
+ "versao": "1.46.5",
  "data": "14/12",
- "zip": "LAILA-1.46.4.zip",
- "sha256": "591edb7bda732f75fe807cd62dccb14f769296c368e697b2b0713cb095163563",
- "tamanho": 16403783,
- "resumo": "Feedback de lore: só a versão atual e só o que foi pedido",
+ "zip": "LAILA-1.46.5.zip",
+ "sha256": "507f1e09fa4282d738d281b4793ece7288549fb02d66d251f6e4ce6039c41731",
+ "tamanho": 16406250,
+ "resumo": "Segurar o Encerrar reinicia a Laila",
  "notas": "notas.html"
 }
