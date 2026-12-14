@@ -1,9 +1,9 @@
 {
- "versao": "1.47.4",
+ "versao": "1.47.5",
  "data": "14/12",
- "zip": "LAILA-1.47.4.zip",
- "sha256": "5c7882c2009eb1529a1feee0c5241164e0d2da8fdcb31754785c42524367c9af",
- "tamanho": 16452668,
- "resumo": "Ditado na placa de vídeo e com barra de progresso",
+ "zip": "LAILA-1.47.5.zip",
+ "sha256": "2bc375dd5e7ecce8d9d19023fe0abd12bf98829ee20570f2d7b11ccc166dd5bd",
+ "tamanho": 16453584,
+ "resumo": "Ditado em todas as caixas de texto",
  "notas": "notas.html"
 }
