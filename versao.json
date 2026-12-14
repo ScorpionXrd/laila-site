@@ -1,9 +1,9 @@
 {
- "versao": "1.46.5",
+ "versao": "1.47",
  "data": "14/12",
- "zip": "LAILA-1.46.5.zip",
- "sha256": "507f1e09fa4282d738d281b4793ece7288549fb02d66d251f6e4ce6039c41731",
- "tamanho": 16406250,
- "resumo": "Segurar o Encerrar reinicia a Laila",
+ "zip": "LAILA-1.47.zip",
+ "sha256": "19b618afc858071e2d86856614b5cfd6b33504ce92e3f56bc48ec2c4db8443c7",
+ "tamanho": 16413175,
+ "resumo": "Feedback do mestre no modo jogador",
  "notas": "notas.html"
 }
