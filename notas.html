@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.46.3 · 14 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.46.4 · 14 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,12 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.46.3</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.46.4</footer>
 <script>const V=[
+{v:'1.46.4',d:'14/12',t:'Feedback de lore: só a versão atual e só o que foi pedido',tag:'Mestre',g:[
+ ['Só a versão atual',['Quando chegava uma versão nova de uma lore, ela herdava da anterior os textos já redigidos de cada ponto, a abertura do feedback, os pontos gerais e as decisões que não estavam presas a uma frase. O jogador recebia de novo críticas que já tinha corrigido.','Agora a versão nova só herda o que está preso a uma frase que não mudou: a cor, o comentário e a decisão daquela frase. O resto fica guardado na versão antiga e a revisão recomeça.','Uma lore que já herdou essas coisas mostra o aviso “recomeçar a revisão desta versão”.']],
+ ['O que foi pedido nesta entrega',['Na lateral da lore, escolha o que o jogador recebeu: a criação completa (os Requisitos de criação) ou um pedido colado, como a etapa do Conceito. Os pedidos ficam guardados na mesa, e uma lore nova já vem com o último usado.','Com um pedido escolhido, as exigências conferidas pela Laila vêm dele. A Escriba recebe o pedido como a única coisa que pode cobrar, com as proibições e o ponto onde o texto termina. A criação completa só serve para apontar contradição.']],
+ ['A Escriba confere antes de entregar',['No fim da leitura, um passo confere cada ponto contra o pedido e descarta o que cobra algo que o pedido não pede, algo que ele proíbe (o contrato, por exemplo), o que vem depois do fim pedido (a reabilitação depois da crise, por exemplo) ou o que inventa uma regra do cenário. Os descartados aparecem num quadro à parte.','O feedback redigido passa pela mesma conferência. O que não cabe chega desmarcado e com aviso, e os pontos novos que não cabem nem são propostos.','É um modelo pequeno: a conferência reduz esses erros, mas não garante. Leia antes de enviar.']]]},
 {v:'1.46.3',d:'14/12',t:'Download da Escriba destravado, Prontos e versão à vista',tag:'Geral',g:[
  ['Download da Escriba',['Um download que travava no meio (a conexão parava de mandar dados) deixava a Laila “baixando” para sempre: não dava para cancelar, nem apagar, nem começar de novo.','Agora, se nada chega por 60 segundos, a Laila refaz a conexão sozinha e continua de onde parou (até 6 vezes).','Durante o download há “pausar” e “cancelar e apagar o que baixou”. Um download parcial mostra quanto já foi baixado, com “continuar o download” e “apagar o parcial e começar do zero”.','Esta correção vem no Laila.exe novo: atualize pela própria Laila.']],
  ['Prontos',['Cada pedido à Escriba guarda onde foi feito. Se ela termina quando você está em outra tela, o aviso traz “ver o resultado”, que volta para lá: a mesma mesa, a mesma tela, a mesma lore.','O botão “Prontos”, no alto, lista o que ela terminou nesta sessão, com a hora e onde foi pedido. Os ainda não vistos aparecem com um número.']],

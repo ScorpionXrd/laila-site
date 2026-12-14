@@ -1,9 +1,9 @@
 {
- "versao": "1.46.3",
+ "versao": "1.46.4",
  "data": "14/12",
- "zip": "LAILA-1.46.3.zip",
- "sha256": "bbcdc12e1187abb5754999134cdef14655877c32b21f1018473b13f480bbec4a",
- "tamanho": 16397692,
- "resumo": "Download da Escriba destravado, Prontos e versão à vista",
+ "zip": "LAILA-1.46.4.zip",
+ "sha256": "591edb7bda732f75fe807cd62dccb14f769296c368e697b2b0713cb095163563",
+ "tamanho": 16403783,
+ "resumo": "Feedback de lore: só a versão atual e só o que foi pedido",
  "notas": "notas.html"
 }
