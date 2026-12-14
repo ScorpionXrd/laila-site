@@ -1,9 +1,9 @@
 {
- "versao": "1.46",
+ "versao": "1.46.1",
  "data": "13/12",
- "zip": "LAILA-1.46.zip",
- "sha256": "c21c6a461721b4630da9ae0399b2af4d7ee668cb492d11dfd59628ed5e6cac0e",
- "tamanho": 16385137,
- "resumo": "A leitura da lore conversa entre si",
+ "zip": "LAILA-1.46.1.zip",
+ "sha256": "4448d628427e827919d2a7d170481cf2babb91994afde4dfd909d06b4d7a9990",
+ "tamanho": 16386131,
+ "resumo": "Livros apagados explicados e aviso do túnel",
  "notas": "notas.html"
 }
