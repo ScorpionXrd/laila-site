@@ -1,9 +1,9 @@
 {
- "versao": "1.46.1",
+ "versao": "1.46.2",
  "data": "13/12",
- "zip": "LAILA-1.46.1.zip",
- "sha256": "4448d628427e827919d2a7d170481cf2babb91994afde4dfd909d06b4d7a9990",
- "tamanho": 16386131,
- "resumo": "Livros apagados explicados e aviso do túnel",
+ "zip": "LAILA-1.46.2.zip",
+ "sha256": "c81ac25bb0aa43eabc3309d2f3d010868ece71996e31152fbbd9d017089ace52",
+ "tamanho": 16386370,
+ "resumo": "O celular usa os dados do PC",
  "notas": "notas.html"
 }
