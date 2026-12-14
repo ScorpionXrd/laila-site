@@ -1,9 +1,9 @@
 {
- "versao": "1.47.3",
+ "versao": "1.47.4",
  "data": "14/12",
- "zip": "LAILA-1.47.3.zip",
- "sha256": "3cd2cb0869b07d7bbc4c44b8d0561242bcda1d07ae55a09c6d1da33586c1b79d",
- "tamanho": 16448439,
- "resumo": "Ditado escreve enquanto você fala",
+ "zip": "LAILA-1.47.4.zip",
+ "sha256": "5c7882c2009eb1529a1feee0c5241164e0d2da8fdcb31754785c42524367c9af",
+ "tamanho": 16452668,
+ "resumo": "Ditado na placa de vídeo e com barra de progresso",
  "notas": "notas.html"
 }

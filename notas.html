@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.47.3 · 14 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.47.4 · 14 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,12 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.47.3</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.47.4</footer>
 <script>const V=[
+{v:'1.47.4',d:'14/12',t:'Ditado na placa de vídeo e com barra de progresso',tag:'Geral',g:[
+ ['Placa de vídeo',['Com uma placa NVIDIA, a janela do ditado oferece um pacote à parte (cerca de 650 MB) que transcreve várias vezes mais rápido que o processador: alguns segundos de fala em cerca de um segundo.','Se a Escriba estiver ocupando a placa naquela hora, o ditado usa o processador e avisa.']],
+ ['Barra de progresso',['Depois de parar a gravação, o microfone vira uma barra com a porcentagem e termina em “✓ pronto”: dá para saber quando acabou e quando dá para ditar de novo.','A estimativa aprende o tempo que o seu computador leva a cada uso.']],
+ ['Escrever no fim, de novo',['No processador, escrever enquanto fala não compensava: cada trecho levava mais tempo que a própria fala. O padrão voltou a ser transcrever tudo no fim. Com a placa de vídeo, vale ligar o modo ao vivo na janela do ditado.']]]},
 {v:'1.47.3',d:'14/12',t:'Ditado escreve enquanto você fala',tag:'Geral',g:[
  ['Escrever enquanto fala',['O áudio é cortado nas pausas (depois de uns 3 segundos de fala) e cada trecho vai para a transcrição enquanto você continua falando. O texto aparece frase a frase, com alguns segundos de atraso, sempre na ordem e a partir do cursor.','Quem preferir pode desligar na janela do ditado: aí tudo é transcrito no fim, um pouco mais preciso, porque o whisper vê o contexto inteiro.','Cada trecho leva junto o fim do que já foi escrito, para a transcrição manter o fio.']],
  ['Nomes e palavras do seu mundo',['A janela do ditado ganhou uma lista de palavras que ele deve conhecer, além dos nomes da mesa, que já entram sozinhos.','Um nome que o ditado ouve quase igual a um conhecido é trocado pelo certo: “Baldris” vira “Valdris”. Isso vale só para palavras com maiúscula, então “mora” continua “mora”.','Para casos teimosos, escreva uma correção fixa, como “Baldris => Valdris”.']],
