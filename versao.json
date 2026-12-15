@@ -1,9 +1,9 @@
 {
- "versao": "1.47.5",
+ "versao": "1.48",
  "data": "14/12",
- "zip": "LAILA-1.47.5.zip",
- "sha256": "2bc375dd5e7ecce8d9d19023fe0abd12bf98829ee20570f2d7b11ccc166dd5bd",
- "tamanho": 16453584,
- "resumo": "Ditado em todas as caixas de texto",
+ "zip": "LAILA-1.48.zip",
+ "sha256": "8267668d8e1b6d61c073113fb18c71d6dc52aa3b5cb9f0cbc1ee315b2f3d51ff",
+ "tamanho": 16460059,
+ "resumo": "Avaliação de lore refeita: o básico primeiro, medidas de verdade e um botão para tudo",
  "notas": "notas.html"
 }
