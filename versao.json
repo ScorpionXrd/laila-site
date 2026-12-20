@@ -1,9 +1,9 @@
 {
- "versao": "1.48",
- "data": "14/12",
- "zip": "LAILA-1.48.zip",
- "sha256": "8267668d8e1b6d61c073113fb18c71d6dc52aa3b5cb9f0cbc1ee315b2f3d51ff",
- "tamanho": 16460059,
- "resumo": "Avaliação de lore refeita: o básico primeiro, medidas de verdade e um botão para tudo",
+ "versao": "1.48.1",
+ "data": "19/12",
+ "zip": "LAILA-1.48.1.zip",
+ "sha256": "3ce8906dc371fe540cd55fe856b98afeb5b7a852a4347dc41ef93be8e6428b61",
+ "tamanho": 16480792,
+ "resumo": "Perguntas para desenvolver, detector de IA e ditado em todo lugar",
  "notas": "notas.html"
 }
