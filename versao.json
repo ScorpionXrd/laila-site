@@ -1,9 +1,9 @@
 {
- "versao": "1.48.2",
+ "versao": "1.49",
  "data": "20/12",
- "zip": "LAILA-1.48.2.zip",
- "sha256": "828e43c990ec2aae41a3ff8db5629d81f8657aba141b8d62b96e66bc7770a8eb",
- "tamanho": 16490767,
- "resumo": "Trechos nos pontos do feedback, modo jogador mais completo e ditado na placa de vídeo",
+ "zip": "LAILA-1.49.zip",
+ "sha256": "1ed0b0a4b27edce7b623fd01158eaa29205e01f36ee3bde2ba6797cdd28d95b3",
+ "tamanho": 16783779,
+ "resumo": "PDF escaneado com texto de verdade, e a Escriba enxerga",
  "notas": "notas.html"
 }

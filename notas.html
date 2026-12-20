@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.48.2 · 20/12</p>
+  <p class="sub">Da versão 1.16 à 1.49 · 20/12</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,12 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.48.2</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.49</footer>
 <script>const V=[
+{v:'1.49',d:'20/12',t:'PDF escaneado com texto de verdade, e a Escriba enxerga',tag:'Estante',g:[
+ ['PDF com texto',['Para os livros que a Laila já leu, a Estante monta uma cópia do PDF com o texto escondido por baixo da imagem de cada página. A aparência não muda; Ctrl+F, copiar e colar passam a funcionar em qualquer leitor de PDF.','O arquivo sai na pasta de downloads como “Nome do livro (com texto).pdf”. O livro na Estante continua o original.','Livros lidos em versões anteriores também servem: a Laila relê só as posições das palavras, mantendo o texto que já tinha.']],
+ ['Leitura melhor dos escaneados',['A leitura automática agora entende colunas. Antes ela juntava a linha da coluna da esquerda com a da direita.','No PC, vários leitores trabalham ao mesmo tempo (um para cada 4 núcleos, até 3), então o livro inteiro sai bem mais rápido.','Páginas lidas com pouca confiança, ou com muita tinta e poucas palavras, ficam marcadas como difíceis.']],
+ ['A Escriba relê as páginas difíceis',['Com o módulo de visão, a Escriba olha a imagem da página e transcreve o texto, na placa de vídeo, enquanto o resto do livro segue no processador. Ela leva uns 20 a 30 segundos por página (a ágil).','Ela só substitui a leitura automática quando o resultado parece inteiro. Se vier curto demais ou repetindo, fica a leitura anterior.','O módulo de visão é baixado pela própria Estante (uns 900 MB). Quem já tem os arquivos mmproj na pasta motor não baixa nada.','Nas páginas relidas pela Escriba, a busca no PDF acha a página certa, mas o destaque cai perto da palavra, não em cima dela.']]]},
 {v:'1.48.2',d:'20/12',t:'Trechos nos pontos do feedback, modo jogador mais completo e ditado na placa de vídeo',tag:'Mestre e jogador',g:[
  ['Dá para conferir cada ponto',['Os pontos do feedback agora mostram em que trecho do texto a Escriba se apoia: “No texto: …”. Assim você vê na hora se ela leu de verdade ou está inventando.','Quando o ponto fala de algo que falta, ou que vale para a lore inteira, ele avisa que não tem trecho, em vez de ficar mudo.','Nos pontos extras aparece “A Escriba se apoia em:” ou “Seu comentário sobre:”, com o trecho citado.']],
  ['Drive e Pilar',['A Escriba passou a usar as definições da mesa. Drive é a motivação, o que move o personagem para frente (juntar dinheiro para salvar a irmã). Pilar é o que sustenta o drive e faz ele continuar: um evento, uma pessoa, um sonho (ter uma irmã para salvar).','Valem nas perguntas, no glossário e no aprimoramento do jogador.']],
