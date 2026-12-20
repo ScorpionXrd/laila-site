@@ -1,9 +1,9 @@
 {
- "versao": "1.48.1",
- "data": "19/12",
- "zip": "LAILA-1.48.1.zip",
- "sha256": "3ce8906dc371fe540cd55fe856b98afeb5b7a852a4347dc41ef93be8e6428b61",
- "tamanho": 16480792,
- "resumo": "Perguntas para desenvolver, detector de IA e ditado em todo lugar",
+ "versao": "1.48.2",
+ "data": "20/12",
+ "zip": "LAILA-1.48.2.zip",
+ "sha256": "828e43c990ec2aae41a3ff8db5629d81f8657aba141b8d62b96e66bc7770a8eb",
+ "tamanho": 16490767,
+ "resumo": "Trechos nos pontos do feedback, modo jogador mais completo e ditado na placa de vídeo",
  "notas": "notas.html"
 }
