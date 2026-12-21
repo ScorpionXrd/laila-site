@@ -1,9 +1,9 @@
 {
- "versao": "1.49.1",
+ "versao": "1.49.2",
  "data": "21/12",
- "zip": "LAILA-1.49.1.zip",
- "sha256": "4c292e1c8135bf84b755c2de98a6e74a582059b13f0dcf40a418c7e7f70470c2",
- "tamanho": 16788567,
- "resumo": "A Escriba não toma mais a memória dos outros programas",
+ "zip": "LAILA-1.49.2.zip",
+ "sha256": "a2057a3d01f037d1835b0888bd873233c98e7f842252c6593e2f12c7cd15b179",
+ "tamanho": 16790164,
+ "resumo": "Feedback da Escriba: cada ponto no seu lugar",
  "notas": "notas.html"
 }

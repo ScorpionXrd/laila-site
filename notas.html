@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.49.1 · 21/12</p>
+  <p class="sub">Da versão 1.16 à 1.49.2 · 21/12</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,12 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.49.1</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.49.2</footer>
 <script>const V=[
+{v:'1.49.2',d:'21/12',t:'Feedback da Escriba: cada ponto no seu lugar',tag:'Mestre',g:[
+ ['O erro que parecia invenção',['Quando a Escriba reescrevia o feedback, a Laila encaixava cada ponto reescrito pela posição na lista, e não pelo número. Se a Escriba juntava ou trocava a ordem de um ponto, todos os seguintes ficavam deslocados: o texto aparecia preso ao ponto errado, com o trecho de outro. Parecia que ela apontava coisas que não estão na lore.','Agora cada ponto volta para o de mesmo número. Se o texto reescrito não tiver nada a ver com o ponto original, fica o original.']],
+ ['Aviso de “fora do pedido”',['A conferência contra o pedido tinha o mesmo deslocamento e julgava a lore em vez do feedback, então marcava quase todos os pontos. Agora ela olha só o feedback e diz qual é o problema: pede o que o pedido proíbe, pede o que vem depois do fim, manda tirar o que o pedido fixa, ou inventa regra do cenário.']],
+ ['Medidas mais honestas',['Com uma lore de poucas frases muito longas, a Laila dava um rótulo só para cada frase e as contas saíam erradas (“52% do texto é a crise”, “nenhuma frase trata de núcleos”). Abaixo de 6 frases, essas medidas não aparecem mais. Vale também para as lores já analisadas.','“Falta gênero, idade ou nome” não aparece quando o texto mostra isso (por exemplo, quando usa “ele” ou diz a idade).']]]},
 {v:'1.49.1',d:'21/12',t:'A Escriba não toma mais a memória dos outros programas',tag:'Escriba',g:[
  ['Placa de vídeo',['A Escriba deixa 2 GB da placa sempre livres para os outros programas (navegador, jogos, vídeo). Antes ela enchia a placa quase até o fim, e o Opera chegava a fechar e reabrir quando precisava de memória de vídeo.','Se os outros programas já estão usando muito, ela ocupa só o que sobrou: fica mais lenta, mas não derruba ninguém.','Quem quiser outra folga pode pôr o valor em MB no arquivo motor\\folga-placa.txt.']],
  ['RAM',['O cache de conversa da Escriba na RAM agora fica em 1 GB (antes podia chegar a 8 GB).','A Escriba sábia roda quase toda na RAM. Se não houver RAM livre suficiente quando ela vai começar, a ágil faz o trabalho e a tela avisa. Com RAM no limite, o Windows fica sem ar e o PC pode travar.']]]},
