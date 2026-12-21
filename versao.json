@@ -1,9 +1,9 @@
 {
- "versao": "1.49",
- "data": "20/12",
- "zip": "LAILA-1.49.zip",
- "sha256": "1ed0b0a4b27edce7b623fd01158eaa29205e01f36ee3bde2ba6797cdd28d95b3",
- "tamanho": 16783779,
- "resumo": "PDF escaneado com texto de verdade, e a Escriba enxerga",
+ "versao": "1.49.1",
+ "data": "21/12",
+ "zip": "LAILA-1.49.1.zip",
+ "sha256": "4c292e1c8135bf84b755c2de98a6e74a582059b13f0dcf40a418c7e7f70470c2",
+ "tamanho": 16788567,
+ "resumo": "A Escriba não toma mais a memória dos outros programas",
  "notas": "notas.html"
 }
