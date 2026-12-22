@@ -1,9 +1,9 @@
 {
- "versao": "1.49.2",
- "data": "21/12",
- "zip": "LAILA-1.49.2.zip",
- "sha256": "a2057a3d01f037d1835b0888bd873233c98e7f842252c6593e2f12c7cd15b179",
- "tamanho": 16790164,
- "resumo": "Feedback da Escriba: cada ponto no seu lugar",
+ "versao": "1.50",
+ "data": "22/12",
+ "zip": "LAILA-1.50.zip",
+ "sha256": "89053654437e3a77da48be36b197af88cd8a481986fce86880f0f794d38f904e",
+ "tamanho": 16861419,
+ "resumo": "A Oficina do cenário: criar um mundo do zero, com as suas referências",
  "notas": "notas.html"
 }
