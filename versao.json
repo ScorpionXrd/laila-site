@@ -1,9 +1,9 @@
 {
- "versao": "1.53.4",
+ "versao": "1.53.5",
  "data": "23/12",
- "zip": "LAILA-1.53.4.zip",
- "sha256": "30653997d3bf35af5bb33dfd6bf8f7a3efed5b032c8ca3cfb05031a1f603b332",
- "tamanho": 16939749,
- "resumo": "Ditado: usa o microfone de verdade, não o virtual",
+ "zip": "LAILA-1.53.5.zip",
+ "sha256": "fac69d7d1f412a218fea67a6546c304f561fa63ec0bf0b6df8a967770126acc0",
+ "tamanho": 16941100,
+ "resumo": "Fila de referências na Oficina",
  "notas": "notas.html"
 }
