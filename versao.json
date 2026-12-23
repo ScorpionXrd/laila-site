@@ -1,9 +1,9 @@
 {
- "versao": "1.53.1",
+ "versao": "1.53.2",
  "data": "23/12",
- "zip": "LAILA-1.53.1.zip",
- "sha256": "c0593528aa1dbbf1438eba995faaf4df1423352d29c6d60c490b4d189687c159",
- "tamanho": 16936367,
- "resumo": "Ditado: a voz chegava cortada",
+ "zip": "LAILA-1.53.2.zip",
+ "sha256": "671125ccadbfef7b8b0cd21e4a262106bbce9e817ad7b7129040269c2442bd54",
+ "tamanho": 16937154,
+ "resumo": "O painel do ditado ficou fácil de achar",
  "notas": "notas.html"
 }
