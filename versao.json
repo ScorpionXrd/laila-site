@@ -1,9 +1,9 @@
 {
- "versao": "1.51",
- "data": "22/12",
- "zip": "LAILA-1.51.zip",
- "sha256": "3dff4e32f57b8b87a30f5f83167414ced99b50dc4631d5e165be1dd1a8bfb997",
- "tamanho": 16894892,
- "resumo": "Kits de gênero (cultivo, artes marciais, portais) e uma pesquisa de referências que lê o mundo da obra",
+ "versao": "1.52",
+ "data": "23/12",
+ "zip": "LAILA-1.52.zip",
+ "sha256": "049acfe64fc80336b2ef9d992466ff54c21f852a69fa561eb4b0852b2de2ee2a",
+ "tamanho": 16930842,
+ "resumo": "Ditado fiel em fala longa",
  "notas": "notas.html"
 }

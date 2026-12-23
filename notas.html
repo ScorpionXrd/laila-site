@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.51 · 22 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.52 · 23 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,13 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.51</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.52</footer>
 <script>const V=[
+{v:'1.52',d:'23/12',t:'Ditado fiel em fala longa',tag:'Todos',g:[
+ ['O que saía errado',['Numa fala longa, o texto vinha com frases desconexas, partes puladas e partes inventadas. Eram várias causas somadas, e cada uma foi testada com o mesmo modelo que a Laila usa.','Partes puladas: a gravação perdia pedaços quando a tela estava ocupada, e o whisper cortava a frase que caía na virada de cada 30 segundos.','Partes inventadas: ia para o whisper uma lista enorme de nomes da campanha, e o silêncio virava texto.']],
+ ['O que mudou',['A gravação roda fora da página. O botão mostra o nível da sua voz e o tempo.','Entrou um detector de voz (0,9 MB), que tira o silêncio antes de escrever. A Laila baixa sozinha, uma vez.','O whisper recebe um contexto curto: as suas palavras primeiro, depois termos do gênero e nomes da mesa, até caber. Deixe as mais importantes no começo da lista.','Palavra, frase ou trecho repetido em laço é cortado. “Não, não, não”, com vírgula, fica.','Se a placa de vídeo estiver ocupada, ele escreve pelo processador.']],
+ ['Últimas gravações',['As 5 últimas ficam em dados/ditado, só neste computador, com o áudio, o texto e onde rodou. Na janela do ditado dá para ouvir, comparar e apagar.']],
+ ['O que saber',['O ditado ainda erra palavras incomuns. Para corrigir sempre, escreva uma linha “ouvido => certo” na lista de palavras.','No processador ficou mais lento do que era com a placa: é o preço de ouvir com mais cuidado.']]]},
 {v:'1.51',d:'22/12',t:'Kits de gênero (cultivo, artes marciais, portais) e uma pesquisa de referências que lê o mundo da obra',tag:'Mestre',g:[
  ['Aba Gênero, na Oficina',['Quatro kits que se combinam: Cultivo (xianxia), Mundo marcial (wuxia, murim), Portais e caçadores, e O poder voltou (energia antiga no mundo de hoje).','Cada um traz o que o leitor já espera e os clichês gastos, com um jeito de virar cada um. Você marca usar, adaptar ou evitar, como nas referências, e a escolha chega à Essência, aos Alicerces e à Escriba.','“Escada” tem modelos de reinos e ranks para começar a sua. “Onde se aprende” tem catorze alternativas à escola de magia: mestre e um aluno, escolta, sindicato, prisão, peregrinação e outras, com o que cada uma dá e o risco.','Mais de cinquenta perguntas do gênero, inclusive sobre o ponto em que dois gêneros se encontram. Aparecem também em “Aprofundar”, nos Alicerces.','Trinta e seis obras para estudar, com o que observar em cada uma. “Pesquisar” leva a obra para as Referências.']],
  ['NPCs do gênero',['Vinte e quatro moldes, com o que a pessoa quer, o que esconde, como fala e o erro que o mestre costuma cometer com ela. Abrem o gerador com o rascunho pronto para mudar.','Quando a Escriba monta um NPC, ela recebe dois moldes que combinam com a sua ideia e a lista dos clichês de personagem a evitar.','Novo estilo de nomes: marcial, com povos misturados e alcunhas de lutador.']],
