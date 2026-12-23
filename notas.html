@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.54 · 23 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.54.1 · 23 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,10 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.54</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.54.1</footer>
 <script>const V=[
+{v:'1.54.1',d:'23/12',t:'Leitura pelo pedido em obras famosas',tag:'Mestre',g:[
+ ['Referências',['Testada com pedidos específicos em obras populares, a leitura falhava nas wikis enormes: abria cartas de jogo e produtos em vez da página do assunto. Agora ela busca também pelos nomes que você cita (Nen, Fremen, Marinha), descarta jogos, músicas e produtos e abre as páginas pelo assunto.','Em página longa, ela lê o índice e abre as seções que respondem ao pedido. Antes, lia só o começo.','A conferência final podia jogar fora itens certos. Agora ela não consegue zerar a lista.','Obra com nome de uma palavra só não puxa mais páginas de outra coisa: “Hunter” chegou a trazer uma loja de botas.','Para procurar um assunto, ela usa a wiki em inglês, que costuma ser a completa.','Limite: ainda pode entrar uma página de missão ou de personagem perto do assunto. O trecho copiado mostra de onde cada item saiu.']]]},
 {v:'1.54',d:'23/12',t:'A Escriba lê a obra atrás do que você pediu',tag:'Mestre',g:[
  ['O defeito',['Pedir só um aspecto de uma obra não funcionava: a Escriba trazia o que a obra tem de mais famoso, e “ler de novo” trazia os mesmos assuntos, com outros nomes, mesmo depois de ignorados. Muitas vezes a única fonte era uma sinopse de 40 palavras que nem falava do que foi pedido.']],
  ['Leitura pelo pedido',['No alto de cada referência agora há “O que você quer desta obra” e “O que não quer”, e a escolha entre “Só o que eu pedi” e “A obra toda”.','Ela separa o pedido em aspectos e mostra o que entendeu. Se um pedaço do texto não faz sentido (acontece no ditado), ela pergunta.','Depois procura fontes sobre aquilo: busca na web, escolhe as páginas certas da wiki de fãs, mesmo das pequenas, e lê também as tabelas, onde costumam estar os níveis e as técnicas.','Cada item é conferido contra o pedido e contra o que você recusou antes de aparecer.','Quando as fontes não falam do assunto, ela diz. Se der ideias a partir do seu pedido, elas vêm marcadas como ideia, não como fato da obra.']],

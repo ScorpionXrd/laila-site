@@ -1,9 +1,9 @@
 {
- "versao": "1.54",
+ "versao": "1.54.1",
  "data": "23/12",
- "zip": "LAILA-1.54.zip",
- "sha256": "429de7cb644a0224effedb1e27595000aad5020f514e663db09ce75e6b8a63e3",
- "tamanho": 16949883,
- "resumo": "A Escriba lê a obra atrás do que você pediu",
+ "zip": "LAILA-1.54.1.zip",
+ "sha256": "e5fc526ca6c68fb72fb5dee8c27308163faf0023b784706c38d78bace77b3877",
+ "tamanho": 16953280,
+ "resumo": "Leitura pelo pedido em obras famosas",
  "notas": "notas.html"
 }
