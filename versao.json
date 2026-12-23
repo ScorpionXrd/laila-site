@@ -1,9 +1,9 @@
 {
- "versao": "1.53.2",
+ "versao": "1.53.3",
  "data": "23/12",
- "zip": "LAILA-1.53.2.zip",
- "sha256": "671125ccadbfef7b8b0cd21e4a262106bbce9e817ad7b7129040269c2442bd54",
- "tamanho": 16937154,
- "resumo": "O painel do ditado ficou fácil de achar",
+ "zip": "LAILA-1.53.3.zip",
+ "sha256": "fb0f942909ed2ff37601e29e594448472accfac18d59e3c35f83f6df8117546e",
+ "tamanho": 16939063,
+ "resumo": "Ditado: quando a voz fica baixa no meio",
  "notas": "notas.html"
 }
