@@ -1,9 +1,9 @@
 {
- "versao": "1.52",
+ "versao": "1.53",
  "data": "23/12",
- "zip": "LAILA-1.52.zip",
- "sha256": "049acfe64fc80336b2ef9d992466ff54c21f852a69fa561eb4b0852b2de2ee2a",
- "tamanho": 16930842,
- "resumo": "Ditado fiel em fala longa",
+ "zip": "LAILA-1.53.zip",
+ "sha256": "b3942ffc46216bf44ce7cc7ad048b869cecdaa864bbbe6f4653edb4a60f2a335",
+ "tamanho": 16934145,
+ "resumo": "Oficina e ditado acertados no uso real, no Windows",
  "notas": "notas.html"
 }
