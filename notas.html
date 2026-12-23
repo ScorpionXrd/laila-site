@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.53.3 · 23 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.53.4 · 23 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,11 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.53.3</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.53.4</footer>
 <script>const V=[
+{v:'1.53.4',d:'23/12',t:'Ditado: usa o microfone de verdade, não o virtual',tag:'Todos',g:[
+ ['A causa',['No computador do mestre, o microfone padrão era o virtual do Voicemod, e o som já saía dele cortado, antes de chegar ao navegador. Ouvir bem no retorno do programa não garante que ele entregue o mesmo som aos outros.']],
+ ['O que mudou',['Se o padrão for um microfone de programa (Voicemod, cabo virtual, NVIDIA Broadcast e parecidos), o ditado procura o microfone físico e avisa qual está usando. O Voicemod continua normal nos outros programas.','“Testar os microfones” agora pede uma leitura só: a Laila ouve por todos ao mesmo tempo, conta os acertos de cada um e fica com o melhor.','Dá para escolher outro microfone na lista. A sua escolha manda, mesmo que seja o virtual.','O aviso de “só repetiu uma palavra” podia descartar um ditado longo com muita repetição. Corrigido.']]]},
 {v:'1.53.3',d:'23/12',t:'Ditado: quando a voz fica baixa no meio',tag:'Todos',g:[
  ['Ditado',['Se o volume da voz despenca no meio da fala, a Laila sobe esse trecho antes de escrever. No teste com voz simulada, frases que se perdiam voltaram.','“Testar o microfone” agora mostra uma frase para você ler três vezes, 10 segundos cada. A Laila abre o microfone de três jeitos, conta quantas palavras acertou em cada um e passa a usar o melhor.','As três leituras ficam em “Últimas gravações”, só no computador, e ocupam o lugar das mais antigas (são guardadas cinco).','Voz que some por completo não volta: o nivelador só ajuda quando ainda há som.']]]},
 {v:'1.53.2',d:'23/12',t:'O painel do ditado ficou fácil de achar',tag:'Todos',g:[

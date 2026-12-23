@@ -1,9 +1,9 @@
 {
- "versao": "1.53.3",
+ "versao": "1.53.4",
  "data": "23/12",
- "zip": "LAILA-1.53.3.zip",
- "sha256": "fb0f942909ed2ff37601e29e594448472accfac18d59e3c35f83f6df8117546e",
- "tamanho": 16939063,
- "resumo": "Ditado: quando a voz fica baixa no meio",
+ "zip": "LAILA-1.53.4.zip",
+ "sha256": "30653997d3bf35af5bb33dfd6bf8f7a3efed5b032c8ca3cfb05031a1f603b332",
+ "tamanho": 16939749,
+ "resumo": "Ditado: usa o microfone de verdade, não o virtual",
  "notas": "notas.html"
 }
