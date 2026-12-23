@@ -1,9 +1,9 @@
 {
- "versao": "1.53",
+ "versao": "1.53.1",
  "data": "23/12",
- "zip": "LAILA-1.53.zip",
- "sha256": "b3942ffc46216bf44ce7cc7ad048b869cecdaa864bbbe6f4653edb4a60f2a335",
- "tamanho": 16934145,
- "resumo": "Oficina e ditado acertados no uso real, no Windows",
+ "zip": "LAILA-1.53.1.zip",
+ "sha256": "c0593528aa1dbbf1438eba995faaf4df1423352d29c6d60c490b4d189687c159",
+ "tamanho": 16936367,
+ "resumo": "Ditado: a voz chegava cortada",
  "notas": "notas.html"
 }
