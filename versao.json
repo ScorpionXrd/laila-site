@@ -1,9 +1,9 @@
 {
- "versao": "1.53.5",
+ "versao": "1.54",
  "data": "23/12",
- "zip": "LAILA-1.53.5.zip",
- "sha256": "fac69d7d1f412a218fea67a6546c304f561fa63ec0bf0b6df8a967770126acc0",
- "tamanho": 16941100,
- "resumo": "Fila de referências na Oficina",
+ "zip": "LAILA-1.54.zip",
+ "sha256": "429de7cb644a0224effedb1e27595000aad5020f514e663db09ce75e6b8a63e3",
+ "tamanho": 16949883,
+ "resumo": "A Escriba lê a obra atrás do que você pediu",
  "notas": "notas.html"
 }

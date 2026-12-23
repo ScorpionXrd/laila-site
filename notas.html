@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.53.5 · 23 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.54 · 23 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,13 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.53.5</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.54</footer>
 <script>const V=[
+{v:'1.54',d:'23/12',t:'A Escriba lê a obra atrás do que você pediu',tag:'Mestre',g:[
+ ['O defeito',['Pedir só um aspecto de uma obra não funcionava: a Escriba trazia o que a obra tem de mais famoso, e “ler de novo” trazia os mesmos assuntos, com outros nomes, mesmo depois de ignorados. Muitas vezes a única fonte era uma sinopse de 40 palavras que nem falava do que foi pedido.']],
+ ['Leitura pelo pedido',['No alto de cada referência agora há “O que você quer desta obra” e “O que não quer”, e a escolha entre “Só o que eu pedi” e “A obra toda”.','Ela separa o pedido em aspectos e mostra o que entendeu. Se um pedaço do texto não faz sentido (acontece no ditado), ela pergunta.','Depois procura fontes sobre aquilo: busca na web, escolhe as páginas certas da wiki de fãs, mesmo das pequenas, e lê também as tabelas, onde costumam estar os níveis e as técnicas.','Cada item é conferido contra o pedido e contra o que você recusou antes de aparecer.','Quando as fontes não falam do assunto, ela diz. Se der ideias a partir do seu pedido, elas vêm marcadas como ideia, não como fato da obra.']],
+ ['Recusar e apagar',['O que você marca como “Ignorar” sai da lista, fica recolhido em “Ignoradas” e não volta. Há um botão para ignorar de uma vez tudo que você não decidiu.','Cada cartão de referência tem um × para apagar, com desfazer.','Marcar “Ignorar” registrava por engano que você tinha gostado da leitura, e isso escondia a caixa de correção. Corrigido.']],
+ ['Limites',['Obra pouco conhecida pode não ter quase nada escrito na internet. Nesse caso, duas ou três frases suas rendem mais que outra busca.','A leitura pelo pedido leva de 1 a 3 minutos com a sábia, numa placa de 8 GB. Muitas buscas seguidas podem ser recusadas por alguns minutos.','As palavras da busca saem do computador: o nome da obra e termos do que você pediu. O resto do cenário, não.']]]},
 {v:'1.53.5',d:'23/12',t:'Fila de referências na Oficina',tag:'Mestre',g:[
  ['Referências',['Dá para cadastrar outra obra enquanto a Escriba lê a anterior. As próximas entram numa fila e começam sozinhas. O cartão mostra “na fila, 2ª”, e dá para tirar.','A tela da leitura fica recolhida no canto, e o que você está escrevendo não perde o cursor quando uma leitura termina.','Trocar de campanha no meio não perde a leitura: ela entra quando você volta. A fila daquela campanha espera.','Limite: a fila vive na página aberta. Se você recarregar ou fechar a Laila, as obras continuam na lista, mas quem estava esperando precisa ser pedido de novo.','Antes, uma segunda obra era recusada e deixava um cartão vazio na lista. Se sobrou algum, abra e use “tirar”.']]]},
 {v:'1.53.4',d:'23/12',t:'Ditado: usa o microfone de verdade, não o virtual',tag:'Todos',g:[
