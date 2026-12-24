@@ -1,9 +1,9 @@
 {
- "versao": "1.57",
+ "versao": "1.57.1",
  "data": "24/12",
- "zip": "LAILA-1.57.zip",
- "sha256": "583e6558a8075df6c567651a184727d675aca2bc8f46eaf84b3b5338288cc791",
- "tamanho": 17056655,
- "resumo": "Consertos: o modo de perguntas e ajustes do jogador, com o feedback do mestre dentro",
+ "zip": "LAILA-1.57.1.zip",
+ "sha256": "563aa3dd77591fd303366350ece6184aac5927a18fbd7ad68b5e6558efa572a5",
+ "tamanho": 17059552,
+ "resumo": "Leitura da lore com menos alarme falso",
  "notas": "notas.html"
 }
