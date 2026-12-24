@@ -1,9 +1,9 @@
 {
- "versao": "1.58",
+ "versao": "1.59",
  "data": "24/12",
- "zip": "LAILA-1.58.zip",
- "sha256": "9943b97596beb9f4a3962c99c23ffa7f5027c93d5b46a11d43b2357e2dc3de83",
- "tamanho": 17086662,
- "resumo": "Versões da lore à vista, núcleos, pilares e drive explicados, e o fim da aba Revisar",
+ "zip": "LAILA-1.59.zip",
+ "sha256": "f731b2d364607e9b7fd1e3448985027a50fa77b583bb858b0fdb3f36320af2a1",
+ "tamanho": 17097950,
+ "resumo": "Corrigir a Escriba, e o feedback montado ponto a ponto",
  "notas": "notas.html"
 }
