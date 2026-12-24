@@ -1,9 +1,9 @@
 {
- "versao": "1.56.1",
+ "versao": "1.57",
  "data": "24/12",
- "zip": "LAILA-1.56.1.zip",
- "sha256": "abf01b4c18bd737771f7c8280fb86aaf8ebd4640afe286d74ca39930e6ce6839",
- "tamanho": 17037032,
- "resumo": "Tela do Mundo sem vãos e selo da Escriba que se move",
+ "zip": "LAILA-1.57.zip",
+ "sha256": "583e6558a8075df6c567651a184727d675aca2bc8f46eaf84b3b5338288cc791",
+ "tamanho": 17056655,
+ "resumo": "Consertos: o modo de perguntas e ajustes do jogador, com o feedback do mestre dentro",
  "notas": "notas.html"
 }
