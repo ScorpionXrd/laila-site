@@ -1,9 +1,9 @@
 {
- "versao": "1.54.1",
- "data": "23/12",
- "zip": "LAILA-1.54.1.zip",
- "sha256": "e5fc526ca6c68fb72fb5dee8c27308163faf0023b784706c38d78bace77b3877",
- "tamanho": 16953280,
- "resumo": "Leitura pelo pedido em obras famosas",
+ "versao": "1.55",
+ "data": "24/12",
+ "zip": "LAILA-1.55.zip",
+ "sha256": "ea6d3d1805ae971d22435071398ac3322e081174f87e55afc85657267b145970",
+ "tamanho": 16991426,
+ "resumo": "Cenário passo a passo, referências de nicho e atalhos novos",
  "notas": "notas.html"
 }
