@@ -1,9 +1,9 @@
 {
- "versao": "1.56",
+ "versao": "1.56.1",
  "data": "24/12",
- "zip": "LAILA-1.56.zip",
- "sha256": "9d546a2f45111260e7534f9b78d358534c555a9c655178b34853b2e0773c2e77",
- "tamanho": 17034249,
- "resumo": "Feedback por degraus, personagem de suporte com a Escriba e o arquivo do jogador",
+ "zip": "LAILA-1.56.1.zip",
+ "sha256": "abf01b4c18bd737771f7c8280fb86aaf8ebd4640afe286d74ca39930e6ce6839",
+ "tamanho": 17037032,
+ "resumo": "Tela do Mundo sem vãos e selo da Escriba que se move",
  "notas": "notas.html"
 }
