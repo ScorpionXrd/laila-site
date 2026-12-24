@@ -46,7 +46,7 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
 </style></head><body><header class="topo band">
   <div class="marca">LAILA</div>
   <h1>Notas de atualização</h1>
-  <p class="sub">Da versão 1.16 à 1.57.1 · 24 de dezembro de 2026</p>
+  <p class="sub">Da versão 1.16 à 1.57.2 · 24 de dezembro de 2026</p>
   <p class="lead">Nesse período a Laila ganhou a Escriba, uma IA opcional que roda no seu computador e lê os seus textos de verdade; o Trials, com casos que ensinam narrativa e mesa; o Masterclass, com aulas para mestre e jogador; a sinopse da campanha; a ficha do jogador; o Aprimorar; e a atualização pela própria Laila.</p>
   <div class="nums"><div><b>40</b><span>casos no Trials, cada um ensinando um conceito</span></div><div><b>43</b><span>aulas no Masterclass</span></div><div><b>410</b><span>fichas na biblioteca de personagem</span></div><div><b>122</b><span>técnicas na biblioteca do mestre</span></div><div><b>0</b><span>bytes do que você escreve saem do computador com a Escriba</span></div></div>
 </header>
@@ -56,8 +56,15 @@ h1{font:400 clamp(40px,7vw,68px)/1.02 "Cormorant Garamond",Georgia,serif;margin:
   <h2>O que ainda está limitado</h2>
   <ul id="lim"></ul>
 </section>
-<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.57.1</footer>
+<footer class="band rod">LAILA · notas tiradas do plano de trabalho do projeto · versão atual 1.57.2</footer>
 <script>const V=[
+{v:'1.57.2',d:'24/12',t:'Janela parada não apaga mais mudanças, e a Escriba lembra o que já pediu',tag:'Correção',g:[
+ ['Perda de mudanças (grave)',['Recarregar ou fechar uma janela regravava o personagem, ou a campanha, com a versão que estava na memória, mesmo sem nada novo. Se outra janela tivesse mudado algo, a mudança sumia. Agora só grava se houver algo por gravar.','No modo jogador, se o personagem mudar em outra janela, esta carrega a versão nova sozinha.']],
+ ['A Escriba na Criação do personagem',['Ela lia só o começo da sinopse. Agora lê bem mais, e quando não cabe tudo escolhe as partes que têm a ver com o personagem.','Recebe o nome de cada campo, e a explicação deles: propósito íntimo não é tentação, crença falsa é errada de propósito. Idade, família e ganchos, que ficavam de fora, entram.','As respostas às exigências do mestre (sistema, plataforma) não são mais avaliadas como história.','Uma proibição do mestre vale só para o que ela diz.']],
+ ['Memória entre rodadas',['Ela recebe o que pediu na rodada anterior e a ordem de não pedir o contrário. A nota mostra o que foi dito antes naquele campo.','Cada nota tem “discordo: não apontar de novo”. Dá para desfazer.']],
+ ['Conferência',['Saem as notas que citam um nome que não existe, uma proibição que o mestre não escreveu, uma contradição com algo de que o cenário não fala, ou um trecho elogiado na mesma leitura. O que saiu fica numa lista, com o motivo.']],
+ ['As frases de entrada da Laila',['A Criação mostra como a resposta entra na história (“Quando algo dói, ele se defende assim: …”). Se a resposta já começa do mesmo jeito, a entrada sai.','Na leitura do mestre, essas frases não contam mais como clichê nem repetição do jogador.']],
+ ['Limites',['As instruções novas da Escriba ainda não foram medidas com o modelo de verdade; o que é regra foi testado.','Trocar um parentesco (dizer que um amigo é o pai) só a própria Escriba pode perceber, e ela pode errar.','A atualização entre janelas vale para o personagem. Na campanha, continua o aviso para escolher a versão, e ele não alcança o celular.']]]},
 {v:'1.57.1',d:'24/12',t:'Leitura da lore com menos alarme falso',tag:'Correção',g:[
  ['Feedback por degraus e Consertos',['A Escriba agora confere os próprios apontamentos antes de mostrar. O que ela não consegue sustentar com um trecho do texto cai.','Quando ela copia um trecho com alguma palavra trocada ou cortada, a Laila acha a frase certa no texto. Antes o ponto era descartado, e uma lore longa podia aparecer como se não tivesse núcleo nenhum.','Se a história termina antes, no meio ou depois da crise passou a ser decidido pelos trechos da crise e do que vem depois dela.','Uma coisa só é dada como proibida ou contrária ao cenário se o trecho fala mesmo do assunto da regra.']],
  ['Regras que não dependem da Escriba',['Irmãos com nomes parecidos e o mesmo sobrenome não são mais tratados como erro de escrita.','Alguém apresentado com vírgula (“a irmã mais nova, Lia, …”) não é mais tomado por nome trocado.','“Todo mundo já sabe disso” só aparece para termos do cenário, não para palavras comuns.','“Não defina o contrato” (ou o poder, ou a arma) agora pega quem conta que ele foi firmado, e não confunde mais “e” com “é”.','A palavra “suporte” no sentido comum não conta mais como termo de ficha.']],

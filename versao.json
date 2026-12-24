@@ -1,9 +1,9 @@
 {
- "versao": "1.57.1",
+ "versao": "1.57.2",
  "data": "24/12",
- "zip": "LAILA-1.57.1.zip",
- "sha256": "563aa3dd77591fd303366350ece6184aac5927a18fbd7ad68b5e6558efa572a5",
- "tamanho": 17059552,
- "resumo": "Leitura da lore com menos alarme falso",
+ "zip": "LAILA-1.57.2.zip",
+ "sha256": "1f06df9083e1427f89ac645156f30e5a1258bc6eb9c753f055a89be1f5c1dae4",
+ "tamanho": 17069386,
+ "resumo": "Janela parada não apaga mais mudanças, e a Escriba lembra o que já pediu",
  "notas": "notas.html"
 }
