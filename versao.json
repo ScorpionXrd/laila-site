@@ -1,9 +1,9 @@
 {
- "versao": "1.57.2",
+ "versao": "1.58",
  "data": "24/12",
- "zip": "LAILA-1.57.2.zip",
- "sha256": "1f06df9083e1427f89ac645156f30e5a1258bc6eb9c753f055a89be1f5c1dae4",
- "tamanho": 17069386,
- "resumo": "Janela parada não apaga mais mudanças, e a Escriba lembra o que já pediu",
+ "zip": "LAILA-1.58.zip",
+ "sha256": "9943b97596beb9f4a3962c99c23ffa7f5027c93d5b46a11d43b2357e2dc3de83",
+ "tamanho": 17086662,
+ "resumo": "Versões da lore à vista, núcleos, pilares e drive explicados, e o fim da aba Revisar",
  "notas": "notas.html"
 }
