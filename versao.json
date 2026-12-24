@@ -1,9 +1,9 @@
 {
- "versao": "1.55",
+ "versao": "1.56",
  "data": "24/12",
- "zip": "LAILA-1.55.zip",
- "sha256": "ea6d3d1805ae971d22435071398ac3322e081174f87e55afc85657267b145970",
- "tamanho": 16991426,
- "resumo": "Cenário passo a passo, referências de nicho e atalhos novos",
+ "zip": "LAILA-1.56.zip",
+ "sha256": "9d546a2f45111260e7534f9b78d358534c555a9c655178b34853b2e0773c2e77",
+ "tamanho": 17034249,
+ "resumo": "Feedback por degraus, personagem de suporte com a Escriba e o arquivo do jogador",
  "notas": "notas.html"
 }
