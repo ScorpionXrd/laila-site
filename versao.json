@@ -1,9 +1,9 @@
 {
- "versao": "1.60",
+ "versao": "1.60.1",
  "data": "25/12",
- "zip": "LAILA-1.60.zip",
- "sha256": "b66ed4d9291a20153aba0bd47d9f5c855298ebf6acb8a3713523e503053aa4fa",
- "tamanho": 17713371,
- "resumo": "Do mundo inteiro à sinopse, passo a passo",
+ "zip": "LAILA-1.60.1.zip",
+ "sha256": "748496180ddb892b43bef1afaf76ec6c70d9c76057161cd67fe630aa1665a985",
+ "tamanho": 17714313,
+ "resumo": "O que a bateria com lores de verdade mostrou",
  "notas": "notas.html"
 }
