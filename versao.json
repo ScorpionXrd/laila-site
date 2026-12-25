@@ -1,9 +1,9 @@
 {
- "versao": "1.59.1",
+ "versao": "1.60",
  "data": "25/12",
- "zip": "LAILA-1.59.1.zip",
- "sha256": "ee930fe1e476b8301e2705957fea56e5c099ac99877e888425a68cd11d6e3eb1",
- "tamanho": 17694728,
- "resumo": "Os links das respostas nos livros funcionam todos",
+ "zip": "LAILA-1.60.zip",
+ "sha256": "b66ed4d9291a20153aba0bd47d9f5c855298ebf6acb8a3713523e503053aa4fa",
+ "tamanho": 17713371,
+ "resumo": "Do mundo inteiro à sinopse, passo a passo",
  "notas": "notas.html"
 }
