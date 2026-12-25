@@ -1,9 +1,9 @@
 {
- "versao": "1.60.1",
+ "versao": "1.60.2",
  "data": "25/12",
- "zip": "LAILA-1.60.1.zip",
- "sha256": "748496180ddb892b43bef1afaf76ec6c70d9c76057161cd67fe630aa1665a985",
- "tamanho": 17714313,
- "resumo": "O que a bateria com lores de verdade mostrou",
+ "zip": "LAILA-1.60.2.zip",
+ "sha256": "324ca21b24a7105055b5671804d6c8178591935ce2f0469ec6c41c51fa46e3ee",
+ "tamanho": 17714915,
+ "resumo": "Proibição do pedido: a Laila mostra, você decide",
  "notas": "notas.html"
 }
