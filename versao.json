@@ -1,9 +1,9 @@
 {
- "versao": "1.67",
+ "versao": "2.0",
  "data": "26/12",
- "zip": "LAILA-1.67.zip",
- "sha256": "cec74a534452116f2cfde2fae8dc125a0832e33c88192aeb97cd57e085a566b9",
- "tamanho": 20172685,
- "resumo": "Feedback que diz o que fazer",
+ "zip": "LAILA-2.0.zip",
+ "sha256": "95294c50319cad9013ac2647ae3313c01cc772e68e6802f09f003154fa222912",
+ "tamanho": 20203208,
+ "resumo": "Do começo ao fim",
  "notas": "notas.html"
 }
