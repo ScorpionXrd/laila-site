@@ -1,9 +1,9 @@
 {
- "versao": "1.60.2",
+ "versao": "1.61",
  "data": "25/12",
- "zip": "LAILA-1.60.2.zip",
- "sha256": "324ca21b24a7105055b5671804d6c8178591935ce2f0469ec6c41c51fa46e3ee",
- "tamanho": 17714915,
- "resumo": "Proibição do pedido: a Laila mostra, você decide",
+ "zip": "LAILA-1.61.zip",
+ "sha256": "8be656485f1d2d1e524391f2ee0811cd3ca45e8bc732d68ef96450153a8eda5b",
+ "tamanho": 17891238,
+ "resumo": "Relíquia lapidada: um visual só para a Laila inteira",
  "notas": "notas.html"
 }
