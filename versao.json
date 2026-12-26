@@ -1,9 +1,9 @@
 {
- "versao": "1.64.2",
+ "versao": "1.65",
  "data": "26/12",
- "zip": "LAILA-1.64.2.zip",
- "sha256": "5f07d7e7f5e21899080bdb9e4ca02f76533060e4c631c9437a4e56bac31ecba7",
- "tamanho": 19006510,
- "resumo": "Cenas fluidas",
+ "zip": "LAILA-1.65.zip",
+ "sha256": "3ea10cf290d62f61fc803c0d4de30597162899b12968f9389761a3f5d0ab5151",
+ "tamanho": 20165235,
+ "resumo": "Treze visuais vivos",
  "notas": "notas.html"
 }
