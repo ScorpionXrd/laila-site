@@ -1,9 +1,9 @@
 {
- "versao": "2.0.1",
+ "versao": "2.0.2",
  "data": "26/12",
- "zip": "LAILA-2.0.1.zip",
- "sha256": "0f1755029dc83acdb7dd13785a9feaf5c148d3911d9155c49fc630d9bc1be817",
- "tamanho": 20203819,
- "resumo": "Organizar as campanhas",
+ "zip": "LAILA-2.0.2.zip",
+ "sha256": "9835cb17aa7d06094395c7ee7454764ed84f2f4a2f16363f00948381987345a4",
+ "tamanho": 20204852,
+ "resumo": "Ditado: voz mais alta, menos ruído",
  "notas": "notas.html"
 }
