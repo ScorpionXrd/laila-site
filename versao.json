@@ -1,9 +1,9 @@
 {
- "versao": "1.65",
+ "versao": "1.66",
  "data": "26/12",
- "zip": "LAILA-1.65.zip",
- "sha256": "3ea10cf290d62f61fc803c0d4de30597162899b12968f9389761a3f5d0ab5151",
- "tamanho": 20165235,
- "resumo": "Treze visuais vivos",
+ "zip": "LAILA-1.66.zip",
+ "sha256": "5bef1eef82a41eb89c7e118aea4c54411672c897d648a6bcced83ef3d774d7e8",
+ "tamanho": 20174325,
+ "resumo": "A mesa de conserto",
  "notas": "notas.html"
 }
