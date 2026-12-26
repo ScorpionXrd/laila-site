@@ -1,9 +1,9 @@
 {
- "versao": "2.0",
+ "versao": "2.0.1",
  "data": "26/12",
- "zip": "LAILA-2.0.zip",
- "sha256": "95294c50319cad9013ac2647ae3313c01cc772e68e6802f09f003154fa222912",
- "tamanho": 20203208,
- "resumo": "Do começo ao fim",
+ "zip": "LAILA-2.0.1.zip",
+ "sha256": "0f1755029dc83acdb7dd13785a9feaf5c148d3911d9155c49fc630d9bc1be817",
+ "tamanho": 20203819,
+ "resumo": "Organizar as campanhas",
  "notas": "notas.html"
 }
