@@ -1,9 +1,9 @@
 {
- "versao": "1.61",
+ "versao": "1.62",
  "data": "25/12",
- "zip": "LAILA-1.61.zip",
- "sha256": "8be656485f1d2d1e524391f2ee0811cd3ca45e8bc732d68ef96450153a8eda5b",
- "tamanho": 17891238,
- "resumo": "Relíquia lapidada: um visual só para a Laila inteira",
+ "zip": "LAILA-1.62.zip",
+ "sha256": "51e2ee96b4dd62b6d9f6c48672f3000753d8121ee402fa109203af43985469fa",
+ "tamanho": 18325243,
+ "resumo": "Catorze visuais novos, um para cada tipo de mesa",
  "notas": "notas.html"
 }
